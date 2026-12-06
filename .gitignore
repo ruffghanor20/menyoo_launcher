@@ -1,0 +1,10 @@
+*.exe
+*.zip
+*.log
+*.ini
+game-dir.txt
+bin/
+cache/
+data/
+logs/
+dist/
